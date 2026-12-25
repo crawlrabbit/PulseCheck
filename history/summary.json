@@ -4,23 +4,24 @@
     "url": "https://crawlrabbit.com/",
     "icon": "https://icons.duckduckgo.com/ip3/crawlrabbit.com.ico",
     "slug": "crawlrabbit",
-    "status": "down",
-    "uptime": "99.94%",
-    "uptimeDay": "86.53%",
-    "uptimeWeek": "98.08%",
-    "uptimeMonth": "99.56%",
-    "uptimeYear": "99.94%",
+    "status": "up",
+    "uptime": "99.93%",
+    "uptimeDay": "82.93%",
+    "uptimeWeek": "97.56%",
+    "uptimeMonth": "99.44%",
+    "uptimeYear": "99.93%",
     "time": 907,
-    "timeDay": 608,
-    "timeWeek": 671,
-    "timeMonth": 705,
+    "timeDay": 522,
+    "timeWeek": 661,
+    "timeMonth": 699,
     "timeYear": 907,
     "dailyMinutesDown": {
       "2026-02-02": 22,
       "2026-02-04": 25,
       "2026-02-06": 25,
       "2026-04-23": 58,
-      "2026-12-24": 194
+      "2026-12-25": 49,
+      "2026-12-24": 197
     }
   }
 ]
